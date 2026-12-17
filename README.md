@@ -1,73 +1,86 @@
 # Placement Tracker
 
-Placement Tracker is a responsive web application designed to help students organize and monitor their job applications during placement season. It provides an easy way to track companies, job roles, application status, interview progress, and other important details.
+The project is currently under development. Features and tech stack are mentioned at the end for development.
+
+A responsive placement tracking web application designed to help students organise placement opportunities, manage job applications and monitor their application progress.
 
 ## Features
 
-- User Authentication (Sign Up & Login)
-- Add Placement Applications
-- Edit Existing Applications
-- Delete Applications
-- Search Companies
-- Filter by Application Status
-- Dashboard Statistics
-- Dark / Light Mode
-- Responsive Design
-- Local Storage Support
+- View and manage placement opportunities.
+- Track job applications and their statuses.
+- Organise application details in one place.
+- Responsive user interface.
+- Store application data using browser Local Storage.
 
-## Dashboard
+## Technologies Used
 
-The dashboard displays:
-
-- Total Applications
-- Applied
-- Online Assessment
-- Interview
-- Selected
-- Rejected
-
-## Tech Stack
-
-- HTML5
-- CSS3
-- JavaScript (ES6)
+- HTML
+- CSS
+- JavaScript
 - Local Storage
 
-## Project Structure
+## Screenshots
 
-```
-Placement-Tracker/
-│── index.html
-│── style.css
-│── script.js
-│── README.md
-```
+### Dashboard
+![Dashboard](screenshots/login.png)
+![Dashboard](screenshots/details.png)
 
-## How to Run
+### Placement Opportunities
+![Placement Opportunities](screenshots/applications.png)
 
-1. Clone the repository.
+### Application Tracking
+![Application Tracking](screenshots/list.png)
+![Application Tracking](screenshots/filter.png)
 
-```
-git clone <repository-url>
-```
+## Getting Started
 
+1. Clone this repository.
 2. Open the project folder.
+3. Open `index.html` in your browser.
 
-3. Run `index.html` using any modern browser.
+## Future Improvements
 
-No setup or installation is required.
+ The following features are planned for future releases:
 
-## Future Enhancements
+### 1. User Authentication and Role-Based Access
+- Secure student and administrator login/signup.
+- Role-based access for Students, Placement Coordinators and Admins.
+- Separate dashboards and permissions for each user role.
+- Secure session management and authorization.
 
-- Spring Boot Backend
-- MySQL Database
-- Secure Authentication
-- Resume Upload
-- Email Notifications
-- Interview Calendar
-- Application Deadline Reminder
-- Export Data to Excel/PDF
+### 2. Student Dashboard
+- View available placement opportunities.
+- Access company profiles, job descriptions and eligibility criteria.
+- Apply for placement opportunities through the platform.
+- Track application status, including Applied, Shortlisted, Interview Scheduled, Selected and Rejected.
+- View personal application history and placement progress.
+
+### 3. Placement Coordinator Dashboard
+- Create, update and manage placement opportunities.
+- Add company details, job descriptions, eligibility criteria, deadlines and application requirements , ctc , etc.
+- Review and verify student applications.
+- Update application and selection statuses.
+- Monitor student participation and placement statistics.
+
+### 4. Admin Dashboard
+- Centralised access to the placement management system.
+- Manage student and placement coordinator accounts.
+- Oversee placement opportunities and application records.
+- Monitor overall placement statistics and generate reports.
+- Manage platform-level data and activities.
+
+### 5. Backend and Database Integration
+- Develop the backend using Java and Spring Boot.
+- Integrate MySQL for persistent data storage.
+- Build REST APIs for communication between the frontend and backend.
+- Implement data validation, secure access and structured database management.
+
+### 6. Search, Notifications and Analytics
+- Search and filter opportunities by company, role, eligibility and deadline.
+- Notify students about application deadlines and status updates.
+- Provide dashboards displaying application and placement statistics.
+- Generate reports on student participation, selection and placement outcomes.
 
 ## Author
 
-Developed as a frontend project to strengthen JavaScript, Local Storage, CRUD Operations, and responsive web development skills.
+Developed as a project to simplify and organise the student placement tracking process.
